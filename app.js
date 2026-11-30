@@ -812,8 +812,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // 8. LIVE COUNTDOWN TIMER (Next Match)
   // =========================================================================
   function startCountdown() {
-    // Next match: 16 November 2026, 21:10 MSK (vs Myasiko)
-    const targetDate = new Date('2026-11-16T21:10:00+03:00').getTime();
+    // Next match: 1 December 2026, 22:10 MSK (vs FKHNN-2)
+    const targetDate = new Date('2026-12-01T22:10:00+03:00').getTime();
 
     const cdDays = document.getElementById('cdDays');
     const cdHours = document.getElementById('cdHours');
