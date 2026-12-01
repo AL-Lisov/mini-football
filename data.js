@@ -443,23 +443,43 @@ window.SITE_DATA = {
       "team": "МясиКо",
       "city": "Нижний Новгород",
       "shield": "img/shields/myasiko.png",
-      "games": 5,
-      "w": 2,
+      "games": 6,
+      "w": 3,
       "d": 2,
       "l": 1,
-      "goals": "10-8",
-      "diff": "+2",
-      "points": 8,
+      "goals": "12-8",
+      "diff": "+4",
+      "points": 11,
       "form": [
-        "W",
         "W",
         "L",
         "D",
-        "D"
+        "D",
+        "W"
       ]
     },
     {
       "pos": 4,
+      "team": "Красная Рамень",
+      "city": "Останкино",
+      "shield": "img/shields/krasnaya_ramen.jpeg",
+      "games": 6,
+      "w": 2,
+      "d": 1,
+      "l": 3,
+      "goals": "17-22",
+      "diff": "-5",
+      "points": 7,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "pos": 5,
       "team": "ФХНН-2",
       "city": "Нижний Новгород",
       "shield": "img/shields/fkhnn2.png",
@@ -479,27 +499,27 @@ window.SITE_DATA = {
       ]
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "ННГУ имени Н. И. Лобачевского",
       "city": "Нижний Новгород",
       "shield": "img/shields/nngu_lobachevsky.png",
-      "games": 6,
+      "games": 7,
       "w": 2,
-      "d": 0,
+      "d": 1,
       "l": 4,
-      "goals": "17-14",
+      "goals": "21-18",
       "diff": "+3",
-      "points": 6,
+      "points": 7,
       "form": [
-        "L",
         "L",
         "W",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
-      "pos": 6,
+      "pos": 7,
       "team": "Доза Агро",
       "city": "Нижний Новгород",
       "shield": "img/shields/doza_agro.png",
@@ -516,26 +536,6 @@ window.SITE_DATA = {
         "L",
         "D",
         "D"
-      ]
-    },
-    {
-      "pos": 7,
-      "team": "Красная Рамень",
-      "city": "Останкино",
-      "shield": "img/shields/krasnaya_ramen.jpeg",
-      "games": 5,
-      "w": 2,
-      "d": 0,
-      "l": 3,
-      "goals": "13-18",
-      "diff": "-5",
-      "points": 6,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "L"
       ]
     },
     {
@@ -563,15 +563,15 @@ window.SITE_DATA = {
       "team": "Продтерминал",
       "city": "Нижний Новгород",
       "shield": "img/shields/prodterminal.png",
-      "games": 5,
+      "games": 6,
       "w": 0,
       "d": 1,
-      "l": 4,
-      "goals": "5-24",
-      "diff": "-19",
+      "l": 5,
+      "goals": "5-26",
+      "diff": "-21",
       "points": 1,
       "form": [
-        "D",
+        "L",
         "L",
         "L",
         "L",
