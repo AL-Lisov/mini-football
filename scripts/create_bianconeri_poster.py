@@ -121,10 +121,17 @@ def build_bianconeri_poster(
     for sx in range(0, W, stripe_w * 2):
         od.rectangle([(sx, 0), (sx + stripe_w, H)], fill=(255, 255, 255, 5))
 
-    # Top editorial vignette (0..280)
-    for y in range(280):
-        a = int(235 * (1 - y / 280.0) ** 1.15)
+    # Top editorial vignette (0..320)
+    for y in range(320):
+        a = int(242 * (1 - y / 320.0) ** 1.1)
         od.line([(0, y), (W, y)], fill=OBSIDIAN + (a,))
+
+    # Smooth feathered radial shadow behind top-left kicker (no hard rectangle edges)
+    kicker_shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ksd = ImageDraw.Draw(kicker_shadow)
+    ksd.ellipse([(-140, 60), (540, 520)], fill=OBSIDIAN + (190,))
+    kicker_shadow = kicker_shadow.filter(ImageFilter.GaussianBlur(75))
+    overlay = Image.alpha_composite(overlay, kicker_shadow)
 
     # Bottom architectural fade (780..1350)
     for y in range(780, H):
@@ -187,7 +194,7 @@ def build_bianconeri_poster(
     if sub_kicker:
         sk_y = kicker_y + 124
         draw.rectangle([(px, sk_y + 4), (px + 4, sk_y + 24)], fill=ELECTRIC_VOLT + (255,))
-        draw_spaced_text(draw, (px + 14, sk_y), sub_kicker, f_subkicker, MUTED_GRAY, tracking=2)
+        draw_spaced_text(draw, (px + 14, sk_y), sub_kicker, f_subkicker, (225, 232, 240), tracking=2)
 
     # 6. Lower-Third Bianconeri Architectural Scoreboard Plaque (Juve Match Ribbon Style)
     plaque_x1 = margin + 24
