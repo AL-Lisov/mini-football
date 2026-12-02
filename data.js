@@ -341,17 +341,18 @@ window.SITE_DATA = {
       "venue": "ФОК \"Приокский\"",
       "match_id": "4029318",
       "score": "— : —",
-      "status": "scheduled"
+      "status": "next"
     },
     {
       "tour": "15",
-      "date": "1 дек 2026, 22:10",
+      "date": "1 дек 2026",
       "team1": "ФХНН-2 (Нижний Новгород)",
       "team2": "Доза Агро (Нижний Новгород)",
       "venue": "ФОК \"Приокский\"",
       "match_id": "4029320",
-      "score": "— : —",
-      "status": "next"
+      "score": "1 : 2",
+      "status": "completed",
+      "note": "Победа 2:1. Строгая игра от обороны, надежная игра вратаря."
     },
     {
       "tour": "9",
@@ -460,6 +461,26 @@ window.SITE_DATA = {
     },
     {
       "pos": 4,
+      "team": "Доза Агро",
+      "city": "Нижний Новгород",
+      "shield": "img/shields/doza_agro.png",
+      "games": 7,
+      "w": 2,
+      "d": 3,
+      "l": 2,
+      "goals": "10-15",
+      "diff": "-5",
+      "points": 9,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "pos": 5,
       "team": "Красная Рамень",
       "city": "Останкино",
       "shield": "img/shields/krasnaya_ramen.jpeg",
@@ -479,27 +500,27 @@ window.SITE_DATA = {
       ]
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "ФХНН-2",
       "city": "Нижний Новгород",
       "shield": "img/shields/fkhnn2.png",
-      "games": 5,
+      "games": 6,
       "w": 2,
       "d": 1,
-      "l": 2,
-      "goals": "11-17",
-      "diff": "-6",
+      "l": 3,
+      "goals": "12-19",
+      "diff": "-7",
       "points": 7,
       "form": [
         "L",
-        "L",
         "W",
         "W",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
-      "pos": 6,
+      "pos": 7,
       "team": "ННГУ имени Н. И. Лобачевского",
       "city": "Нижний Новгород",
       "shield": "img/shields/nngu_lobachevsky.png",
@@ -515,26 +536,6 @@ window.SITE_DATA = {
         "W",
         "L",
         "W",
-        "D"
-      ]
-    },
-    {
-      "pos": 7,
-      "team": "Доза Агро",
-      "city": "Нижний Новгород",
-      "shield": "img/shields/doza_agro.png",
-      "games": 6,
-      "w": 1,
-      "d": 3,
-      "l": 2,
-      "goals": "8-14",
-      "diff": "-6",
-      "points": 6,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "D",
         "D"
       ]
     },
